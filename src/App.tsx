@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Mail, Phone, Github, Linkedin, Award, Briefcase, Code } from 'lucide-react';
+import { Mail, Phone, Github, Linkedin, Award, Briefcase } from 'lucide-react';
 import HeroScene from './components/HeroScene';
 import ParticleBackground from './components/ParticleBackground';
 import CertificationCard from './components/CertificationCard';
@@ -16,7 +16,7 @@ function App() {
       const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
       setScrollProgress(scrolled);
 
-      const sections = ['home', 'about', 'skills', 'projects', 'certifications', 'contact'];
+      const sections = ['home', 'about', 'projects', 'skills', 'certifications', 'achievements', 'contact'];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {
@@ -44,14 +44,14 @@ function App() {
   };
 
   const certifications = [
-    { title: 'Tata Data Visualisation Job Simulation', org: 'Forage', date: 'Mar 2026', id: 'QNTvS43kXsLRyWWKt' },
-    { title: 'Copado Essentials+', org: 'Copado', date: 'Feb 2026', id: '060585', skills: 'Salesforce DevOps, Copado AI Agents' },
-    { title: 'Copado AI', org: 'Copado', date: 'Feb 2026', id: '060538', skills: 'AI, Prompt Engineering' },
-    { title: 'C++ Training Certificate', org: 'IIT Bombay / Spoken Tutorial', date: 'Dec 2025', id: '46432523AJ' },
-    { title: 'Oracle Certified Foundations Associate', org: 'Oracle', date: 'Aug 2025–Aug 2027', id: '1023548780CI25AICFA', skills: 'Oracle Cloud, Data Management' },
+    { title: 'Oracle Certified Foundations Associate', org: 'Oracle', date: 'Aug 2025 – Aug 2027', id: '', skills: 'Valid till Aug 2027' },
+    { title: 'Copado Essentials+', org: 'Copado', date: 'Feb 2026', id: '', skills: 'Certified' },
+    { title: 'Copado AI', org: 'Copado', date: 'Feb 2026', id: '', skills: 'Certified' },
     { title: 'Artificial Intelligence Foundations', org: 'IBM', date: 'Dec 2025', id: '' },
-    { title: 'Artificial Intelligence Fundamentals', org: 'SkillUp Online', date: 'Dec 2025', id: '2c07594d140f4128b76b6fd8e7c2ff2f' },
-    { title: 'Tata Cybersecurity Analyst Job Simulation', org: 'Forage', date: 'Aug 2025', id: 'HrLp7HWYFwtRwjryk' }
+    { title: 'C++ Training Completion Certificate', org: 'Spoken Tutorial, IIT Bombay', date: 'Dec 2025', id: '' },
+    { title: 'Data Visualisation Job Simulation', org: 'Tata / Forage', date: 'Mar 2026', id: '' },
+    { title: 'Cybersecurity Analyst Job Simulation', org: 'Tata / Forage', date: 'Aug 2025', id: '' },
+    { title: 'IDE Bootcamp Certificate of Participation', org: 'Wadhwani Foundation', date: 'Apr 2026', id: '', skills: 'National Level' }
   ];
 
   return (
@@ -74,9 +74,10 @@ function App() {
               {[
                 { id: 'home', label: 'Home' },
                 { id: 'about', label: 'About' },
-                { id: 'skills', label: 'Skills' },
                 { id: 'projects', label: 'Projects' },
+                { id: 'skills', label: 'Skills' },
                 { id: 'certifications', label: 'Certifications' },
+                { id: 'achievements', label: 'Achievements' },
                 { id: 'contact', label: 'Contact' }
               ].map((item) => (
                 <button
@@ -108,9 +109,10 @@ function App() {
               {[
                 { id: 'home', label: 'Home' },
                 { id: 'about', label: 'About' },
-                { id: 'skills', label: 'Skills' },
                 { id: 'projects', label: 'Projects' },
+                { id: 'skills', label: 'Skills' },
                 { id: 'certifications', label: 'Certifications' },
+                { id: 'achievements', label: 'Achievements' },
                 { id: 'contact', label: 'Contact' }
               ].map((item) => (
                 <button
@@ -138,7 +140,10 @@ function App() {
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-300">
-              CS Engineer | Blockchain | AI/ML | Cybersecurity
+              National Level Winner — IDE Bootcamp | B.Tech CSE | Aspiring AI/ML Engineer
+            </p>
+            <p className="text-lg text-gray-400">
+              Buxar, Bihar
             </p>
             <button
               onClick={() => scrollToSection('about')}
@@ -165,22 +170,25 @@ function App() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <p className="text-lg text-gray-300 leading-relaxed">
-                I'm Biru Kumar, a Computer Science Engineering student at Government Engineering College, Buxar, pursuing my B.Tech degree (2025-2029).
+                I'm Biru Kumar, a Computer Science Engineering student at Government Engineering College, Buxar (2025-2029).
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                Passionate about Blockchain Technology, Cloud Computing, Cybersecurity, AI, and Machine Learning. As the founder of Organic Mandi, I leverage technology to solve real-world challenges in agricultural supply chains using blockchain and IoT.
+                National Level Winner at IDE Bootcamp Phase 2 (Top 5 out of 40+ teams, 170+ participants from 7 states), aspiring AI/ML Engineer with passion for building impactful solutions using AI, Blockchain, and Web Technologies.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                Selected for the prestigious Abdul Kalam Susandhi Fellowship Program, I continuously expand my knowledge through hands-on projects, hackathons, and collaborative learning. Fluent in Hindi and English with strong technical communication skills.
+                Founder of OrganicMandi, a blockchain-powered agricultural supply chain platform. All Bihar Rank 6 for the startup pitched at Tech Miti '25, MIT Muzaffarpur. Selected for the prestigious Abdul Kalam Susandhi Fellowship Program.
+              </p>
+              <p className="text-lg text-gray-300 leading-relaxed">
+                Actively working on innovative projects combining AI, Blockchain, IoT, and Web Development to solve real-world problems.
               </p>
 
               <div className="flex flex-wrap gap-3 pt-6">
-                <span className="px-4 py-2 border border-cyan-400 text-cyan-400 rounded-full text-sm">Blockchain Developer</span>
-                <span className="px-4 py-2 border border-blue-400 text-blue-400 rounded-full text-sm">Supply Chain Solutions</span>
-                <span className="px-4 py-2 border border-purple-400 text-purple-400 rounded-full text-sm">Web3 DApps</span>
-                <span className="px-4 py-2 border border-cyan-400 text-cyan-400 rounded-full text-sm">IoT & Hardware</span>
-                <span className="px-4 py-2 border border-blue-400 text-blue-400 rounded-full text-sm">Cloud & AI</span>
-                <span className="px-4 py-2 border border-purple-400 text-purple-400 rounded-full text-sm">Cybersecurity</span>
+                <span className="px-4 py-2 border border-cyan-400 text-cyan-400 rounded-full text-sm">AI/ML Engineer</span>
+                <span className="px-4 py-2 border border-blue-400 text-blue-400 rounded-full text-sm">Blockchain Dev</span>
+                <span className="px-4 py-2 border border-purple-400 text-purple-400 rounded-full text-sm">Full Stack</span>
+                <span className="px-4 py-2 border border-cyan-400 text-cyan-400 rounded-full text-sm">IoT Enthusiast</span>
+                <span className="px-4 py-2 border border-blue-400 text-blue-400 rounded-full text-sm">Web Builder</span>
+                <span className="px-4 py-2 border border-purple-400 text-purple-400 rounded-full text-sm">Startup Founder</span>
               </div>
             </div>
 
@@ -199,16 +207,97 @@ function App() {
             <h3 className="text-3xl font-bold text-cyan-400 mb-8">Education</h3>
             <div className="space-y-4">
               <div className="p-6 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 transition-all">
-                <h4 className="text-xl font-bold text-cyan-400">B.Tech in Computer Science & Engineering</h4>
-                <p className="text-gray-400">Government Engineering College, Buxar (2025–2029, Ongoing)</p>
+                <h4 className="text-xl font-bold text-cyan-400">B.Tech – Computer Science Engineering</h4>
+                <p className="text-gray-400">Government Engineering College, Buxar | 2025–2029</p>
+                <p className="text-gray-500 text-sm">Bihar Engineering University</p>
               </div>
               <div className="p-6 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 transition-all">
-                <h4 className="text-xl font-bold text-cyan-400">Class XII (Science) – 85.8%</h4>
-                <p className="text-gray-400">C.M. Science College, Darbhanga (Bihar Board)</p>
+                <h4 className="text-xl font-bold text-cyan-400">Class XII – 85.8%</h4>
+                <p className="text-gray-400">C.M.S.C. College, Darbhanga | 2025</p>
               </div>
               <div className="p-6 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 transition-all">
-                <h4 className="text-xl font-bold text-cyan-400">Class X – 90%</h4>
-                <p className="text-gray-400">High School, Hulaspatti (Bihar Board)</p>
+                <h4 className="text-xl font-bold text-cyan-400">Class X – 90% | School Topper – 1st Rank</h4>
+                <p className="text-gray-400">High School Hulaspatti | 2023</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Work Experience */}
+          <div className="mt-20">
+            <h3 className="text-3xl font-bold text-cyan-400 mb-8">Work Experience</h3>
+            <div className="space-y-4">
+              <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
+                <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – EDC IIT Delhi</h4>
+                <p className="text-gray-400 text-sm mb-3">Entrepreneurship Development Cell, IIT Delhi | Dec 2025 – Feb 2026</p>
+                <ul className="space-y-1 text-gray-300 text-sm">
+                  <li>• Promoted IIT Delhi's tech fest across campus, driving student participation and awareness</li>
+                  <li>• Coordinated outreach activities representing the event at GEC Buxar</li>
+                </ul>
+              </div>
+
+              <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
+                <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – Careers360</h4>
+                <p className="text-gray-400 text-sm mb-3">Oct 2025 – Dec 2025</p>
+                <ul className="space-y-1 text-gray-300 text-sm">
+                  <li>• Promoted the platform and collected verified college reviews from students across campus</li>
+                </ul>
+              </div>
+
+              <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
+                <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – GUESSS India 2025</h4>
+                <p className="text-gray-400 text-sm mb-3">IIT Mandi | Sep 2025 – Dec 2025</p>
+                <ul className="space-y-1 text-gray-300 text-sm">
+                  <li>• Promoted the GUESSS India 2025 entrepreneurship survey; engaged students, faculty and entrepreneurship cells</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Projects Section */}
+      <section id="projects" className="min-h-screen py-20 relative overflow-hidden bg-gradient-to-b from-black via-blue-900/10 to-black">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center">
+            <span className="bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text text-transparent">Projects</span>
+          </h2>
+
+          <div className="space-y-8">
+            {/* Sahayak */}
+            <div className="p-8 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 transition-all">
+              <div className="flex items-start space-x-4">
+                <Briefcase className="text-cyan-400 mt-1" size={32} />
+                <div className="flex-1">
+                  <h3 className="text-2xl font-bold text-cyan-400 mb-2">Sahayak – WhatsApp Health Assistant</h3>
+                  <p className="text-gray-400 text-sm mb-3">Python, Flask, Twilio API, WhatsApp API | Apr 2026</p>
+                  <ul className="space-y-2 text-gray-300 mb-4 text-sm">
+                    <li>• Built a WhatsApp-based health chatbot for elderly patient care with medicine reminders, health check-ins, progress tracking and emergency alerts</li>
+                    <li>• Implemented full patient onboarding flow, auto-scheduled medicine reminders using background threads, and 6-hourly health check-ins via Twilio</li>
+                    <li>• Deployed on Railway with gunicorn; patient data persisted via JSON database</li>
+                    <li className="font-semibold text-cyan-300">• Top 5 out of 40+ teams at IDE Bootcamp Phase 2, Edition 3 – National Level, NIT Patna (170+ participants, 7 states)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* OrganicMandi */}
+            <div className="p-8 bg-gradient-to-r from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-lg hover:border-purple-500/60 transition-all">
+              <div className="flex items-start space-x-4">
+                <Award className="text-purple-400 mt-1" size={32} />
+                <div className="flex-1">
+                  <h3 className="text-2xl font-bold text-purple-400 mb-2">OrganicMandi – Blockchain Agricultural Supply Chain</h3>
+                  <p className="text-gray-400 text-sm mb-3">Polygon Blockchain, IoT Sensors, Smart Contracts, QR Code, GPS, React.js | 2025</p>
+                  <ul className="space-y-2 text-gray-300 mb-4 text-sm">
+                    <li>• Designed a blockchain-powered transparent supply chain to eliminate middlemen and ensure fair farmer pricing</li>
+                    <li>• Integrated IoT sensors and lab verification to permanently record crop data on the Polygon blockchain</li>
+                    <li>• Built a QR code-based consumer verification system enabling farm-to-table food traceability</li>
+                    <li>• Used smart contracts to automate quality checks, pricing, and supply chain stage updates</li>
+                    <li className="font-semibold text-purple-300">• All Bihar Rank 6 – pitched at Tech Miti '25, MIT Muzaffarpur</li>
+                  </ul>
+                  <a href="https://organicmandi.store" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 font-semibold">
+                    Visit Website →
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -229,139 +318,19 @@ function App() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: 'Programming Languages', skills: 'C (Basic), Python, JavaScript/TypeScript, SQL' },
-              { title: 'Blockchain & Web3', skills: 'Polygon Blockchain, Supply Chain Transparency Projects, Smart Contracts, Web3 DApps' },
-              { title: 'Cloud & AI', skills: 'Oracle Cloud Infrastructure, Oracle Cloud 2025 Certified AI Foundations, Gemini for Google Workspace' },
-              { title: 'Cybersecurity', skills: 'Network Security Basics, Ethical Hacking Concepts, Tata Cybersecurity Fundamentals, Cryptography Basics' },
-              { title: 'Web Development', skills: 'React.js, Node.js, HTML5, CSS3, Tailwind CSS, REST APIs' },
-              { title: 'IoT Solutions', skills: 'IoT Fundamentals, Sensor Integration, GPS & QR Code Systems, Arduino & Raspberry Pi' },
-              { title: 'Data & Visualization', skills: 'Data Analysis, Python Libraries, Visualization Tools, Tata Data Visualisation Training' },
-              { title: 'Database Management', skills: 'MySQL, PostgreSQL, MongoDB, Supabase, Database Design' },
-              { title: 'Tools & Productivity', skills: 'GitHub, Google Workspace, MS Office, Figma, ChatGPT, Canva, Postman' },
+              { title: 'Languages', skills: 'C, C++, Python, HTML, CSS' },
+              { title: 'AI Tools', skills: 'Claude AI, Gemini, Manus AI, Queen AI, Bolt.new, Replit, ChatGPT' },
+              { title: 'Hosting & Tools', skills: 'GitHub, Firebase, Netlify, Vercel, Railway, Twilio, Domain Management' },
+              { title: 'Frameworks', skills: 'Flask, React.js (Basic), WhatsApp API, Telegram Bot API' },
+              { title: 'Blockchain', skills: 'Polygon, Smart Contracts, QR Verification, IoT Integration' },
+              { title: 'Office & Docs', skills: 'MS Word, MS Excel, MS PowerPoint, Overleaf (LaTeX)' },
+              { title: 'Other', skills: 'AI-assisted Development, Website Building, Chatbot Deployment, Full Stack Basics' },
             ].map((skill, idx) => (
               <div key={idx} className="p-6 bg-gradient-to-br from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 hover:shadow-lg hover:shadow-cyan-500/20 transition-all duration-300">
                 <h3 className="text-xl font-bold text-cyan-400 mb-3">{skill.title}</h3>
                 <p className="text-gray-300 text-sm leading-relaxed">{skill.skills}</p>
               </div>
             ))}
-          </div>
-
-          {/* Tools */}
-          <div className="mt-16">
-            <h3 className="text-3xl font-bold text-cyan-400 mb-8">Tools & Platforms</h3>
-            <div className="flex flex-wrap gap-3">
-              {['GitHub', 'VS Code', 'Google Workspace', 'MS Office', 'Figma', 'Canva', 'Postman', 'Jira', 'Notion', 'Slack', 'Linux Terminal', 'ChatGPT'].map((tool) => (
-                <span
-                  key={tool}
-                  className="px-4 py-2 bg-gradient-to-r from-cyan-900/50 to-blue-900/50 border border-cyan-500/30 text-cyan-300 rounded-full text-sm hover:border-cyan-500/60 hover:shadow-lg hover:shadow-cyan-500/20 transition-all"
-                >
-                  {tool}
-                </span>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Projects Section */}
-      <section id="projects" className="min-h-screen py-20 relative overflow-hidden bg-gradient-to-b from-black via-blue-900/10 to-black">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center">
-            <span className="bg-gradient-to-r from-cyan-400 to-blue-600 bg-clip-text text-transparent">Projects & Experience</span>
-          </h2>
-
-          <div className="space-y-8">
-            {/* Organic Mandi */}
-            <div className="p-8 bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 transition-all">
-              <div className="flex items-start space-x-4">
-                <Briefcase className="text-cyan-400 mt-1" size={32} />
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-cyan-400 mb-2">Organic Mandi (Founder & Developer)</h3>
-                  <p className="text-gray-300 mb-4">
-                    Blockchain-based farm-to-consumer supply chain platform with IoT, QR codes, GPS, and Polygon Layer-2 solutions. Ensures transparency, fair pricing for farmers, and safe food for families.
-                  </p>
-                  <a href="https://organicmandi.store" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 font-semibold">
-                    Visit Website →
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            {/* Smart India Hackathon */}
-            <div className="p-8 bg-gradient-to-r from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-lg hover:border-purple-500/60 transition-all">
-              <div className="flex items-start space-x-4">
-                <Award className="text-purple-400 mt-1" size={32} />
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-purple-400 mb-2">Smart India Hackathon (Team Leader, 2025)</h3>
-                  <p className="text-gray-300 mb-4">
-                    Led team for "Blockchain-Based Supply Chain Transparency for Agricultural Produce". Designed prototype ensuring end-to-end traceability in agricultural products.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Work Experience */}
-            <div className="mt-12">
-              <h3 className="text-3xl font-bold text-cyan-400 mb-6">Work Experience</h3>
-              <div className="space-y-4">
-                <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
-                  <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – EDC IIT Delhi</h4>
-                  <p className="text-gray-400 text-sm mb-3">Entrepreneurship Development Cell, IIT Delhi | Sep 2025 – Dec 2025</p>
-                  <ul className="space-y-1 text-gray-300 text-sm">
-                    <li>• Promoted IIT Delhi's tech fest across campus, driving student participation and awareness</li>
-                    <li>• Coordinated outreach activities representing the event at GEC Buxar</li>
-                  </ul>
-                </div>
-
-                <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
-                  <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – Careers360</h4>
-                  <p className="text-gray-400 text-sm mb-3">Oct 2025 – Dec 2025</p>
-                  <ul className="space-y-1 text-gray-300 text-sm">
-                    <li>• Promoted the Careers360 platform and collected verified college reviews from students</li>
-                    <li>• Conducted campus-wide outreach through the Careers360 review portal</li>
-                  </ul>
-                </div>
-
-                <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
-                  <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – GUESSS India 2025</h4>
-                  <p className="text-gray-400 text-sm mb-3">IIT Mandi | Dec 2025 – Feb 2026</p>
-                  <ul className="space-y-1 text-gray-300 text-sm">
-                    <li>• Promoted the GUESSS India 2025 entrepreneurship survey to boost student participation</li>
-                    <li>• Engaged with students, faculty, and entrepreneurship cells for awareness and outreach</li>
-                  </ul>
-                </div>
-
-                <div className="p-6 bg-gradient-to-r from-cyan-900/20 to-blue-900/20 border border-cyan-500/20 rounded-lg hover:border-cyan-500/40 transition-all">
-                  <h4 className="text-xl font-bold text-cyan-300 mb-1">Campus Ambassador – Anthrasync Solutions Pvt. Ltd.</h4>
-                  <p className="text-gray-400 text-sm mb-3">Oct 2025 – Mar 2026</p>
-                  <ul className="space-y-1 text-gray-300 text-sm">
-                    <li>• Promoted AI-powered real-time learning platform within campus networks</li>
-                    <li>• Led outreach campaigns and facilitated expert-led sessions</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            {/* Achievements */}
-            <div className="mt-12">
-              <h3 className="text-3xl font-bold text-cyan-400 mb-6">Achievements & Awards</h3>
-              <div className="grid md:grid-cols-2 gap-4">
-                {[
-                  'Selected for Abdul Kalam Susandhi Fellowship Program',
-                  'Bihar Free JEE Coaching - All Bihar Rank 28',
-                  'Akash Talent Hunt Exam - All Bihar Rank 33',
-                  'BCECE Rank - 339',
-                  'Class 10th School Topper - 1st Rank',
-                  'Dainik Jagran Pratibha Samman Award',
-                  'Hindustan Pratibha Samman Award',
-                  'Vidyadhan Scholarship (since Class 11)',
-                ].map((achievement, idx) => (
-                  <div key={idx} className="p-4 bg-gradient-to-r from-yellow-900/30 to-orange-900/30 border border-yellow-500/30 rounded-lg hover:border-yellow-500/60 transition-all">
-                    <p className="text-yellow-300 font-semibold text-sm">{achievement}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -375,12 +344,46 @@ function App() {
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center">
-            <span className="bg-gradient-to-r from-green-400 to-emerald-600 bg-clip-text text-transparent">Licenses & Certifications</span>
+            <span className="bg-gradient-to-r from-green-400 to-emerald-600 bg-clip-text text-transparent">Certifications</span>
           </h2>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {certifications.map((cert, idx) => (
               <CertificationCard key={idx} certification={cert} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Achievements Section */}
+      <section id="achievements" className="min-h-screen py-20 relative overflow-hidden bg-gradient-to-b from-black via-yellow-900/10 to-black">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-1/4 right-1/3 w-96 h-96 bg-yellow-500 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-1/4 left-1/3 w-96 h-96 bg-orange-500 rounded-full blur-3xl"></div>
+        </div>
+
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center">
+            <span className="bg-gradient-to-r from-yellow-400 to-orange-600 bg-clip-text text-transparent">Achievements</span>
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-4">
+            {[
+              'National Level Winner (Top 5) – IDE Bootcamp Phase 2, Edition 3, NIT Patna – 40+ teams, 170+ participants, 7 states (Apr 2026)',
+              'All Bihar Rank 6 – OrganicMandi startup pitched at Tech Miti \'25, MIT Muzaffarpur',
+              'Selected – Abdul Kalam Susandhi Fellowship Program',
+              'BCECE Rank 339 | Bihar Free JEE Coaching – All Bihar Rank 28, 4th Division Rank',
+              'Aakash Talent Hunt Exam – All Bihar Rank 33',
+              'Class 10 School Topper – 1st Rank, High School Hulaspatti | 90%',
+              'C Language Coding Competition – 1st Rank, Government Engineering College Buxar',
+              'Dainik Jagran Pratibha Samman – Class XII Academic Excellence Award',
+              'Hindustan Pratibha Samman – Class X Academic Excellence Award',
+              'Essay Writing – Runner-Up (Intra College); Selected for Patna Divisional Round – Umang 2026',
+              'Rangoli Competition – Runner-Up, Intra College Event',
+            ].map((achievement, idx) => (
+              <div key={idx} className="p-4 bg-gradient-to-r from-yellow-900/30 to-orange-900/30 border border-yellow-500/30 rounded-lg hover:border-yellow-500/60 transition-all">
+                <p className="text-yellow-300 font-semibold text-sm">{achievement}</p>
+              </div>
             ))}
           </div>
         </div>
@@ -428,6 +431,26 @@ function App() {
               </a>
             </div>
 
+            {/* Quick Links */}
+            <div className="grid md:grid-cols-2 gap-4 mb-8 text-center">
+              <a
+                href="https://organicmandi.store"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-4 bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-lg hover:border-purple-500/60 text-purple-300 font-semibold"
+              >
+                organicmandi.store
+              </a>
+              <a
+                href="https://github.com/birukumar2"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-4 bg-gradient-to-br from-cyan-900/30 to-blue-900/30 border border-cyan-500/30 rounded-lg hover:border-cyan-500/60 text-cyan-300 font-semibold"
+              >
+                github.com/birukumar2
+              </a>
+            </div>
+
             {/* Social Links */}
             <div className="flex flex-wrap justify-center gap-4">
               <a
@@ -441,7 +464,7 @@ function App() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/birukumar/"
+                href="https://www.linkedin.com/in/birukumar"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 bg-gradient-to-r from-blue-900/50 to-purple-900/50 border border-blue-500/30 text-blue-300 rounded-lg hover:border-blue-500/60 hover:shadow-lg hover:shadow-blue-500/20 transition-all flex items-center space-x-2"
@@ -451,7 +474,7 @@ function App() {
               </a>
 
               <a
-                href="https://www.instagram.com/knight__450/"
+                href="https://www.instagram.com/birukumar.05/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 bg-gradient-to-r from-pink-900/50 to-purple-900/50 border border-pink-500/30 text-pink-300 rounded-lg hover:border-pink-500/60 hover:shadow-lg hover:shadow-pink-500/20 transition-all flex items-center space-x-2"
@@ -462,7 +485,7 @@ function App() {
           </div>
 
           <p className="text-center mt-16 text-gray-400">
-            © 2026 Biru Kumar. All rights reserved. Made with 3D precision.
+            © 2026 Biru Kumar. All rights reserved. Made with AI precision.
           </p>
         </div>
       </section>
