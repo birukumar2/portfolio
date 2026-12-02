@@ -50,9 +50,4 @@ I enjoy working on AI, blockchain, and full-stack development projects that solv
 
 ---
 
-## 🌐 Live Portfolio
-👉 (Add your website link here)
-
----
-
 ⭐ If you like this project, don't forget to star the repo!
